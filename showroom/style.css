@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: black;
+    color: gold;
+}
+
+nav a {
+    color: gold;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    text-align: center;
+    color: white;
+}
+
+.hero-text h2 {
+    font-size: 50px;
+}
+
+.hero-text button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+}
+
+/* Vehicles */
+#cars {
+    padding: 40px;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap; /* important for more cards */
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    width: 250px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+}
+
+/* About */
+#about {
+    padding: 40px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+#about p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* Contact */
+#contact {
+    padding: 40px;
+    text-align: center;
+}
+
+#contact p {
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: gold;
+    text-align: center;
+    padding: 10px;
+}
